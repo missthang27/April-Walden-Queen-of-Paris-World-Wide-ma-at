@@ -9,3 +9,4 @@ of the GNOSIS ( and Have obtained Knowledge to the higest Power - I have Risen!)
 Govenor Kate Brown was the Gov of Oregon at the time of the Crime, President Donald Trump was also In office in 2018,2019,2020
 President Joe Biden and VP Kamala Harris (the Transgender) was not supposed to be in Office in 2020, sacrificing people to become a millionaire. Jo Biden Sacrificed his wife in before entering the the Senate.  Sacrifices were made during Harris's postion as a Attorney in Chicago
 Investigations will be conducted as 2021 was, suppossiblly the year of their Inaguration. ma'at
+Attachment: Oregon Board of Education of 2020; my son Mahleek Rawlins was placed under Hypnosis in a Portland Public School
